@@ -1,0 +1,2 @@
+ip address add 120.0.24.130/25 dev eth0
+ip route add default via 120.0.24.254
